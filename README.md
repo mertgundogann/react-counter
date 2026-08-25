@@ -1,16 +1,56 @@
-# React + Vite
+# React Counter
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A simple counter application built with React.
 
-Currently, two official plugins are available:
+This project was created to practice React fundamentals such as state management, props, controlled inputs, event handling, and form validation.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Features
 
-## React Compiler
+* Increase counter by 1
+* Decrease counter by 1
+* Increase by a custom amount
+* Decrease by a custom amount
+* Prevent negative counter values
+* Reset counter
+* Enter key support
+* Input validation
+* Display last action
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Technologies
 
-## Expanding the ESLint configuration
+* React
+* JavaScript
+* CSS
+* Vite
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## Getting Started
+
+Clone the repository:
+
+```bash
+git clone https://github.com/YOUR_USERNAME/react-counter.git
+```
+
+Install dependencies:
+
+```bash
+npm install
+```
+
+Run the development server:
+
+```bash
+npm run dev
+```
+
+## What I Practiced
+
+* `useState`
+* Props
+* Parent and child component communication
+* Controlled inputs
+* Event handling
+* Functional state updates
+* Conditional logic
+* Form validation
+* Component-based architecture
